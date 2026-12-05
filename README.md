@@ -1,5 +1,4 @@
-This project implements an ongoing tracking of computer assisted validations of the manuscript "Algorithmic Complexity Bounds for Sum-Product Set Constructions"
-with DOI:Algorithmic Complexity Bounds for Sum-Product Set Constructions and currently hosted at https://zenodo.org/records/24481205.
+This project implements an ongoing tracking of computer assisted validations of the manuscript "Algorithmic Complexity Bounds for Sum-Product Set Constructions" hosted at https://zenodo.org/records/24481205.
 
 Below is short abstract of the manuscript:
 
